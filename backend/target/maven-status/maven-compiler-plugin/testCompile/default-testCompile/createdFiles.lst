@@ -1,0 +1,5 @@
+com\hospital\HospitalIntegrationTest.class
+com\hospital\LeaveServiceTest.class
+com\hospital\PaymentServiceTest.class
+com\hospital\PrescriptionServiceTest.class
+com\hospital\AppointmentServiceTest.class
